@@ -1,0 +1,1 @@
+# stk-kontrolni-ukony
